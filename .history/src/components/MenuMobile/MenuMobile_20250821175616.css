@@ -1,0 +1,20 @@
+.menu-mobile {
+  background-color: var(--color-white);
+  width: 100%;
+  max-width: 360px; /* Max-width from Figma layout */
+  /* margin: 0 auto;  Remove margin for fixed positioning */
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Use height instead of min-height */
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 999;
+  box-shadow: -5px 0px 15px rgba(0,0,0,0.1); /* Add a subtle shadow */
+}
+
+.menu-mobile__container {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}

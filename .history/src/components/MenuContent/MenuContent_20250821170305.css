@@ -1,0 +1,20 @@
+.menu-content {
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  flex-grow: 1;
+}
+
+.menu-content__title {
+  font-size: 32px;
+  font-weight: 700; /* Bold */
+  color: var(--color-black-primary);
+  line-height: 40px;
+}
+
+.menu-content__items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

@@ -1,0 +1,18 @@
+.quick-access {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.quick-access__title {
+  font-size: 20px;
+  font-weight: 600; /* Semibold */
+  color: var(--color-black-primary);
+  line-height: 25px;
+}
+
+.quick-access__cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}

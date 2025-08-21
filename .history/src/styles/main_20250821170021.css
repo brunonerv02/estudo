@@ -1,0 +1,28 @@
+:root {
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black-primary: rgba(0, 0, 0, 0.9);
+  --color-black-secondary: rgba(0, 0, 0, 0.07);
+  --color-blue-primary: #3483fa;
+  --color-blue-secondary: rgba(65, 137, 230, 0.15);
+
+  /* Fonts */
+  --font-family-primary: 'Proxima Nova', sans-serif;
+}
+
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  background-color: #f0f0f0; /* Adding a light gray background to see the menu component */
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

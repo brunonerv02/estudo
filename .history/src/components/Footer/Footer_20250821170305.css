@@ -1,0 +1,23 @@
+.footer {
+  background-color: var(--color-white);
+  padding: 24px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  /* This part is tricky because in the design it's a floating button.
+     For now, I will style it as a block at the bottom.
+     A position: sticky or fixed could be used for the floating effect. */
+}
+
+.footer__cta-button {
+  background-color: var(--color-blue-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  padding: 16px 12px;
+  font-family: var(--font-family-primary);
+  font-weight: 600; /* Semibold */
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+}

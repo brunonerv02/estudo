@@ -1,0 +1,25 @@
+.quick-access-card {
+  background-color: var(--color-black-secondary);
+  border-radius: 20px;
+  padding: 24px 20px;
+  width: 152px;
+  height: 128px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.quick-access-card__icon {
+  width: 24px;
+  height: 24px;
+}
+
+.quick-access-card__text {
+  font-size: 16px;
+  font-weight: 600; /* Semibold */
+  color: var(--color-black-primary);
+  letter-spacing: 0.16px;
+  line-height: 1;
+}
